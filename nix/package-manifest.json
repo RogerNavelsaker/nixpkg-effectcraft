@@ -3,15 +3,15 @@
     "type": "github-release",
     "owner": "storytold",
     "repo": "effectcraft",
-    "version": "0.26.0",
-    "tag": "v0.26.0",
-    "archive": "effectcraft-0.26.0-linux-x86_64.tar.gz",
-    "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.tar.gz",
-    "hash": "sha256-0XYDXv1auwqLVeOHUEqpz3HQC0+9Vi0g9o+t9v7HN1c="
+    "version": "0.27.0",
+    "tag": "v0.27.0",
+    "archive": "effectcraft-0.27.0-linux-x86_64.tar.gz",
+    "url": "https://github.com/storytold/effectcraft/releases/download/v0.27.0/effectcraft-0.27.0-linux-x86_64.tar.gz",
+    "hash": "sha256-3JN0pwzBUaSgDO6i2/oOkBgcb6iddNERiQeUpiwMsoU="
   },
   "package": {
     "repo": "effectcraft",
-    "version": "0.26.0"
+    "version": "0.27.0"
   },
   "binary": {
     "name": "effectcraft"
